@@ -1,0 +1,14 @@
+services:
+  oracle-db:
+    image: gvenzl/oracle-free:23-slim
+    container_name: rent-a-car-oracle
+    ports:
+      - "1522:1522"
+    environment:
+      ORACLE_PASSWORD: Grupo04
+    volumes:
+      - oracle-data:/opt/oracle/oradata
+      - ../database:/docker-entrypoint-initdb.d
+
+volumes:
+  oracle-data:

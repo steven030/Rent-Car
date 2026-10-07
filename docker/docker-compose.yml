@@ -5,7 +5,7 @@ services:
     ports:
       - "1522:1522"
     environment:
-      ORACLE_PASSWORD: Grupo04
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD}
     volumes:
       - oracle-data:/opt/oracle/oradata
       - ../database:/docker-entrypoint-initdb.d

@@ -1,0 +1,5 @@
+/// Primera vez descargando el repo
+1- abrir un cmd en esta carperta
+2- ejecutar el commando "docker compose up -d"
+3- esperar a que se descargue la bd
+

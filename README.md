@@ -3,6 +3,7 @@
 > **Sistema de gestión de base de datos para operaciones de alquiler de vehículos**
 
 ## Descripción
+##
 
 **Rent-a-Car Database System** es una solución de base de datos relacional diseñada para gestionar las operaciones principales de una empresa dedicada al alquiler de vehículos.
 

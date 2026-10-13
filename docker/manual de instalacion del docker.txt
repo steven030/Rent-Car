@@ -1,5 +1,31 @@
-/// Primera vez descargando el repo
-1- abrir un cmd en esta carperta
-2- ejecutar el commando "docker compose up -d"
-3- esperar a que se descargue la bd
+Paso 1: editar el archive .env.example y renombrarlo como .env
 
+
+Paso 2: 
+	-En el Proyecto ir a la carpeta docker y ejecutar lo siguiente:
+
+		docker compose --env-file ../.env  -f docker-compose.yml up -d
+
+paso 3:
+	- commando docker ps para ver si ya se lanzo la maquina
+	- Esperar 4 min a que suba la BDD y verificar con el docker logs --tail 20 rent-a-car-oracle
+Paso 4: 
+	Mediante SQL Developer conectarse a la bdd con los siguientes parametros
+		
+		Name: Caribe rent car
+		User: sys
+		password: la misma colocada en el archive
+		Rol: SYSDBA
+		HOSTNAME: localhost o 127.0.0.1
+		PORT: 1522
+		Service Name: FREEPDB1
+Paso 5: 
+	- Abrir el archive Create_user.sql con sql developer
+	- Ejecutar el archive como script
+
+Paso 6:
+	-En el apartado de Oracle Connections buscar Caribe rent car y darle click derecho y buscar propiedades
+	-cambiar el User por rentcar y el rol por default
+Paso 7:
+	-Abrir y ejecutar como script el Create_all.sql en el projecto
+	-Abrir y ejecutar como script el Verificacion.sql

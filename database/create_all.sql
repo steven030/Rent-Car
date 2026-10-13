@@ -31,13 +31,13 @@ PROMPT == Creando claves Foraneas ==
 PROMPT == Creando datos Default ==
 @constraint/03_adding_defaultC.sql
 
-POMPT == Alterando columnas para valores unicos ==
+PROMPT == Alterando columnas para valores unicos ==
 @constraint/04_Unique_values.sql
 
   
 PROMPT == Creando Indices ==
-@indices/...
+@indices/01_indices.sql
 
 PROMPT == Creando Checks == 
-@checks/...
+@check/01_adding_checks.sql
 

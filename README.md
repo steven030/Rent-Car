@@ -382,10 +382,12 @@ El proyecto se encuentra en proceso de implementación y validación de los dife
 
 ---
 ## Colaboradores del proyecto
-**Steven Nuñez - 100531173
-**Jaime Gil - 100558955
-**Maria Santos - 
-**Daniel -
+** Steven Nuñez - 100531173
+** Jaime Gil - 100558955
+** Marcos Pérez 100062769
+** Maria Santos - 100105248
+** Daniel Acosta  - 100727738
+** Cristal Leidy Del Rosario - 100635951
 
 ## Licencia
 

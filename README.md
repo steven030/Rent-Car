@@ -381,6 +381,11 @@ El proyecto se encuentra en proceso de implementación y validación de los dife
 **Control de versiones:** Git / GitHub
 
 ---
+## Colaboradores del proyecto
+**Steven Nuñez - 100531173
+**Jaime Gil - 100558955
+**Maria Santos - 
+**Daniel -
 
 ## Licencia
 

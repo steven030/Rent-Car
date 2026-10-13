@@ -1,0 +1,39 @@
+SET ECHO ON
+SET FEEDBACK ON
+WHENEVER SQLERROR EXIT SQL.SQLCODE
+
+PROMPT == Creando tablas ===
+
+@tables/01_MetodosDePago.sql
+@tables/02_Sucursales.sql
+@tables/03_Clientes.sql
+@tables/04_CategoriasDeVehiculos.sql
+@tables/05_Seguros.sql
+@tables/06_ProveedoresDeMantenimiento.sql
+@tables/07_Empleados.sql
+@tables/08_Vehiculos.sql
+@tables/09_Reservas.sql
+@tables/10_Alquileres.sql
+@tables/11_Pagos.sql
+@tables/12_Devoluciones.sql
+@tables/13_Multas.sql
+@tables/14_Alquiler_seguros.sql
+@tables/15_Mantenimiento.sql
+
+PROMPT == Creando claves primarias ==
+
+@constraint/01_adding_primaryKeys.sql
+
+PROMPT == Creando claves Foraneas ==
+
+@constraint/02_adding_ForeignKeys.sql
+
+PROMPT == Creando datos Default ==
+@constraint/03_adding_defaultC.sql
+
+PROMPT == Creando Indices ==
+@indices/...
+
+PROMPT == Creando Checks == 
+@checks/...
+

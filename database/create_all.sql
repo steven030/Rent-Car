@@ -2,7 +2,9 @@ SET ECHO ON
 SET FEEDBACK ON
 WHENEVER SQLERROR EXIT SQL.SQLCODE
 
-PROMPT == Creando tablas ===
+
+
+PROMPT == Creando tablas ==
 
 @tables/01_MetodosDePago.sql
 @tables/02_Sucursales.sql
@@ -41,6 +43,11 @@ PROMPT == Creando Indices ==
 PROMPT == Creando Checks == 
 @check/01_adding_checks.sql
 
+
+PROMPT == Creando las vistas ==
+@views/Vistas_RentCar.sql
+
+
 PROMPT == Realizando inserciones ==
 @data/01_inserciones.sql
 
@@ -53,5 +60,5 @@ PROMPT == creando sinonimos ==
 PROMPT == agregando permisos jobs ==
 @jobs/00_permiso_jobs.sql
 
-PROMPT == Creando Indices ==
+PROMPT == Creando jobs==
 @jobs/01_jobs.sql

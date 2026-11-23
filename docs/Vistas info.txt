@@ -1,0 +1,4 @@
+Vista,	                           Utilidad para el negocio
+VW_VEHICULOS_LISTOS,	         Saber qué vehículos están disponibles para alquilar, su precio y ubicación.
+VW_ALQUILERES_ACTIVOS,	         Controlar los alquileres activos, clientes, fechas de devolución y alquileres vencidos.
+VW_RENTABILIDAD_VEHICULOS,	 Identificar qué vehículos generan mayores ingresos y cuáles acumulan más costos de mantenimiento.

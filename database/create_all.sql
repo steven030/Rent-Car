@@ -41,3 +41,17 @@ PROMPT == Creando Indices ==
 PROMPT == Creando Checks == 
 @check/01_adding_checks.sql
 
+PROMPT == Realizando inserciones ==
+@data/01_inserciones.sql
+
+PROMPT == Creando usuarios relevantes para el negocio ==
+@users/01_usuarios.sql
+
+PROMPT == creando sinonimos ==
+@synonyms/01_sinonimos.sql
+
+PROMPT == agregando permisos jobs ==
+@jobs/00_permiso_jobs.sql
+
+PROMPT == Creando Indices ==
+@jobs/01_jobs.sql

@@ -19,11 +19,11 @@ add constraint chk_estado_vehiculo check (estado in ('DISPONIBLE','ALQUILADO','M
 alter table mantenimientos
 add constraint chk_tipo_mantenimento check (tipo in ('PREVENTIVO','CORRECTIVO'));
 
--- Verificado tipo de mantimiento
+-- Verificado  que el costo sea positivo
 alter table mantenimientos
 add constraint chk_costo_positivo check (costo >= 0);
 
--- verificando que la fecha de fin de la reserva se mayor que la fecha de inicio
+-- verificando que la fecha de fin de la reserva sea mayor que la fecha de inicio
 alter table reservas
 add constraint chk_fecha_valida check (fecha_fin > fecha_inicio);
 

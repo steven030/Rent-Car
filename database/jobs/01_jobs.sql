@@ -28,7 +28,7 @@ END;
 -- -----------------------------------------------------------------------------
 -- JOB 1: Cancelar reservas vencidas
 -- Una reserva PENDIENTE o CONFIRMADA cuya fecha de inicio ya pasó y que no se
--- convirtió en alquiler se marca como CANCELADA y el vehículo queda libre.
+-- convirtió en alquiler se marca como CANCELADA
 -- -----------------------------------------------------------------------------
 BEGIN
     DBMS_SCHEDULER.CREATE_JOB(

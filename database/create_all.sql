@@ -36,6 +36,9 @@ PROMPT == Creando datos Default ==
 PROMPT == Alterando columnas para valores unicos ==
 @constraint/04_Unique_values.sql
 
+PROMPT == Agregando constraint valores no nulos ==
+@constraint/05_adding_not_null.sql
+
   
 PROMPT == Creando Indices ==
 @indices/01_indices.sql

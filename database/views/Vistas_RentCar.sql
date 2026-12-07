@@ -2,7 +2,7 @@
    PROYECTO RENT-CAR - VISTAS RELEVANTES PARA EL NEGOCIO
    Oracle SQL
    ============================================================
-
+*/
 /* 1. VEHICULOS LISTOS PARA ALQUILAR
    Permite al personal identificar la flota marcada como disponible,
    su tarifa diaria y la sucursal donde se encuentra.
@@ -26,7 +26,7 @@ JOIN CATEGORIAS_VEHICULO CV
     ON CV.ID_CATEGORIA = V.ID_CATEGORIA
 JOIN SUCURSALES S
     ON S.ID_SUCURSAL = V.ID_SUCURSAL
-WHERE V.ESTADO = 'Disponible';
+WHERE V.ESTADO = 'DISPONIBLE';
 
 -- Consultas de VW_VEHICULOS_LISTOS
 -- Ver toda la flota marcada como disponible:
@@ -77,7 +77,7 @@ JOIN VEHICULOS V
     ON V.ID_VEHICULO = A.ID_VEHICULO
 JOIN EMPLEADOS E
     ON E.ID_EMPLEADO = A.ID_EMPLEADO
-WHERE A.ESTADO = 'Activo';
+WHERE A.ESTADO = 'ACTIVO';
 
 -- Consultas de VW_ALQUILERES_ACTIVOS
 -- Ver todos los alquileres activos:

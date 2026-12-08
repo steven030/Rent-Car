@@ -54,6 +54,11 @@ PROMPT == Creando las vistas ==
 PROMPT == Realizando inserciones ==
 @data/01_inserciones.sql
 
+PROMPT == Creando los triggers del negocio ==
+@triggers/01_triggers.sql
+
+
+
 PROMPT == Creando usuarios relevantes para el negocio ==
 @users/01_usuarios.sql
 

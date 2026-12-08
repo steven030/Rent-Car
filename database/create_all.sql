@@ -54,6 +54,18 @@ PROMPT == Creando las vistas ==
 PROMPT == Realizando inserciones ==
 @data/01_inserciones.sql
 
+PROMPT == Creando procedimientos almacenados ==
+@procedures/01_sp_calcular_costo_alquiler.sql
+@procedures/02_sp_actualizar_estado_vehiculo.sql
+@procedures/03_sp_registrar_reserva.sql
+@procedures/04_sp_cancelar_reserva.sql
+@procedures/05_sp_registrar_alquiler.sql
+@procedures/06_sp_registrar_pago.sql
+@procedures/07_sp_registrar_multa.sql
+@procedures/08_sp_registrar_devolucion.sql
+@procedures/09_sp_registrar_mantenimiento.sql
+@procedures/10_sp_generar_reporte_sucursal.sql
+
 PROMPT == Creando los triggers del negocio ==
 @triggers/01_triggers.sql
 
